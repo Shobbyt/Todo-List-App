@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO</title>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex flex-col items-center py-10">
+
+    <h2 class="text-3xl font-bold mb-6 text-gray-800">
+        To Do List
+    </h2>
+
+ 
+    <div class="flex gap-2 w-full max-w-md">
+        <input type="text" id="input-box" placeholder="Enter the task"
+            class="flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-400">
+
+        <button id="add-btn" class="bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition">
+            Add
+        </button>
+    </div>
+
+
+    <ul id="list-container" class="mt-6 w-full max-w-md space-y-2">
+        <!-- <li class="flex justify-between items-center bg-white p-3 rounded-lg shadow">
+            <span>Task Template</span>
+            <button class="bg-red-500 text-white px-3 py-1 rounded hover:bg-red-600">
+                Del
+            </button>
+        </li>
+
+        <li class="flex justify-between items-center bg-white p-3 rounded-lg shadow">
+            <span>Task Template</span>
+            <button class="bg-red-500 text-white px-3 py-1 rounded hover:bg-red-600">
+                Del
+            </button> -->
+        </li>
+    </ul>
+
+    <script src="todo.js"></script>
+</body>
+
+</html>
